@@ -5,7 +5,7 @@ const readings = [
 ];
 
 function needsWater(list) {
-  return list.filter((p) => p.moisture > 30);
+  return list.filter((p) => p.moisture < 30);
 }
 
 console.log("Water these:", needsWater(readings).map((p) => p.name));
